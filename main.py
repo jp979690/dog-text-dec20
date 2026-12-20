@@ -13,6 +13,13 @@ assert "\n" not in TEXT
 DOG_TEXT_GATE = 160
 assert len(TEXT) < DOG_TEXT_GATE
 
+# Second revision, same morning: keep the bark count at two,
+# because a dog who barked twice and was ignored has a genuine
+# grievance, and grievances are funnier than excitement. The
+# dinner complaint stays last, where every dog would put it
+# only because the squirrel happened to come first today.
+assert TEXT == TEXT.lower()
+
 
 def main():
     os.makedirs("/output", exist_ok=True)
