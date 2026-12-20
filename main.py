@@ -7,6 +7,12 @@ TEXT = 'human. the squirrel is back. i barked twice and he did not respect it. b
 assert len(TEXT) + 1 <= 160
 assert "\n" not in TEXT
 
+# Revision note, 20 December: the dog reports the squirrel like a
+# security incident, requests the big shoes as backup, and then
+# files a dinner complaint four minutes after dinner. Priorities.
+DOG_TEXT_GATE = 160
+assert len(TEXT) < DOG_TEXT_GATE
+
 
 def main():
     os.makedirs("/output", exist_ok=True)
